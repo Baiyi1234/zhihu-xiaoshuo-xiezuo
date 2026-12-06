@@ -1,0 +1,204 @@
+{
+  "kind": "revision_validation",
+  "algorithm_version": "1.0.0",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "before_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+  "after_version": "10c03436b081bdc8584897b5a5b28124e946c0099a851efb78c16f053f29c502",
+  "decision": "reject",
+  "reasons": [
+    "缺少要求精确保留的文字",
+    "出现新增的长段字面相同片段"
+  ],
+  "changes": {
+    "same_text": false
+  },
+  "language": {
+    "before": {
+      "score": 89.008,
+      "distance": 0.291104,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.190959,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.036692,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.007592,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.175663,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.012802,
+          "features": 17
+        }
+      },
+      "chars": 271
+    },
+    "after": {
+      "score": 88.327,
+      "distance": 0.310309,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.094478,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.191343,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.007542,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.175304,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.012793,
+          "features": 17
+        }
+      },
+      "chars": 276
+    },
+    "common_metrics": {
+      "before": 89.008,
+      "after": 88.334,
+      "delta": -0.674,
+      "common_measured_features": 131
+    },
+    "selected_tasks": []
+  },
+  "preservation": {
+    "required": {
+      "must_include": [
+        "四点收车",
+        "何老板",
+        "榆树",
+        "青布袋",
+        "搪瓷饭盒"
+      ],
+      "plot_facts": [
+        {
+          "id": "pickup",
+          "description": "何老板来拿落在车厢里的青布袋，他原本想搭末班货车去隔壁市场。"
+        },
+        {
+          "id": "daughter",
+          "description": "袋内是给女儿的搪瓷饭盒，结尾颠簸时他用手托着。"
+        },
+        {
+          "id": "bridge",
+          "description": "货车已经开走，我卸下最后一箱货后用三轮车顺道送他过桥。"
+        }
+      ]
+    },
+    "missing_exact_phrases": [
+      "搪瓷饭盒"
+    ],
+    "editor_facts": {}
+  },
+  "originality": {
+    "before": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 252,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 252,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 252,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "after": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 33,
+      "matched_window_share": 0.128405,
+      "longest_run": 52,
+      "matched_spans": 1,
+      "evidence": [
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "paragraph_id": "p000005",
+          "line": 11,
+          "character_range": [
+            140,
+            201
+          ],
+          "normalized_length": 52,
+          "candidate_excerpt": "我看陈叔。他没有急着进来，从衣兜里捻出一枚旧钥匙，往柜台上一放。上面的红绳跟我妈系围裙的是一种，绳头打了好几个结。\n\n“我"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 257,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 257,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 33,
+          "candidate_windows": 257,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "new_evidence": [
+      {
+        "source_id": "src-7dfcdca11938d519",
+        "paragraph_id": "p000005",
+        "line": 11,
+        "character_range": [
+          140,
+          201
+        ],
+        "normalized_length": 52,
+        "candidate_excerpt": "我看陈叔。他没有急着进来，从衣兜里捻出一枚旧钥匙，往柜台上一放。上面的红绳跟我妈系围裙的是一种，绳头打了好几个结。\n\n“我"
+      }
+    ]
+  },
+  "editor": {
+    "status": "requires_editor",
+    "quality": null,
+    "facts": {},
+    "originality": null,
+    "semantic_improvement": false,
+    "notes": ""
+  }
+}

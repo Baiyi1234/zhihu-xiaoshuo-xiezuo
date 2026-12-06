@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "paragraph_id": "p000003",
+      "document_version": "d265110d5711b1d88c7a618fc13ff3832b788bcd07c4a2f45cbafea517f37db6",
+      "original_text_hash": "c63d5b31b4a594532fe7e2a7a5916a2a1f0ac52d48515b9015853fe90fcebc80",
+      "deviation_type": "editor_dialogue_intent",
+      "severity": "review",
+      "observation": "司机已经把车装好。当前问句像是在问整趟是否取消，没有说出司机正急着腾出通道的诉求。",
+      "revision_instruction": "让司机直接问还要等多久。",
+      "acceptance_criteria": "用一句短问点出司机着急，母亲仍只留黑板。"
+    },
+    {
+      "paragraph_id": "p000030",
+      "document_version": "d265110d5711b1d88c7a618fc13ff3832b788bcd07c4a2f45cbafea517f37db6",
+      "original_text_hash": "bc958e6ab839e4efa2d9631ec412bbc04b9854675a51f99d6f936ef95eae5dde",
+      "deviation_type": "editor_dialogue_intent",
+      "severity": "review",
+      "observation": "郑姨的摊刚准备开，收摊发生在母亲这边。末段最好让母亲依照初次顾客的身份留下。",
+      "revision_instruction": "让母亲表示会站在边上等，也让郑姨自己忙手头的事。",
+      "acceptance_criteria": "保留真实付款和郑姨找零，末尾留在两人的待客动作。"
+    }
+  ]
+}

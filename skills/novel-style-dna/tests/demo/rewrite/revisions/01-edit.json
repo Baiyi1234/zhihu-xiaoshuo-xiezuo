@@ -1,0 +1,53 @@
+{
+  "document_version": "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010",
+  "edits": [
+    {
+      "paragraph_id": "p000001",
+      "original_text_hash": "8f1de3563842a4e0d0977f116488b6494f8d56e6c87d20cb2342e4cfb9b2ce3d",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 3,
+      "range": [
+        8,
+        130
+      ],
+      "replacement": "市场的广播喊四点收车。我把发货单翻到背面，在车尾站着又点了一遍。还差一箱没入库，仓门口的手推车已经让人挪走了。"
+    },
+    {
+      "paragraph_id": "p000002",
+      "original_text_hash": "1e48586818306e85d098a062e26c48d1459315fd45fee61537e7aea7b9861eba",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 5,
+      "range": [
+        132,
+        253
+      ],
+      "replacement": "何老板从榆树底下骑出来，一只脚还勾着脚撑。\n\n“那青布袋呢？我落你车上了，搭个末班车正好带过去。”\n\n“去隔壁市场那趟？刚开出去。我喊都来不及。”"
+    },
+    {
+      "paragraph_id": "p000003",
+      "original_text_hash": "5939044cade8f2cd4135c6f58eee50ab647ff33588910c5067e35f5a02b50b60",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 7,
+      "range": [
+        255,
+        383
+      ],
+      "replacement": "何老板踮起脚，从三轮车最里面把袋子捞出来。他扒开袋口给我看。里头是个搪瓷饭盒，盖子有点松，用橡皮筋勒着。\n\n“我闺女中午问了。她那个大了，蒸饭放不进锅。”"
+    },
+    {
+      "paragraph_id": "p000004",
+      "original_text_hash": "1ab893cc6eccb685fb65d863075858c988528999fb5dd50e7d96d5b3baa52368",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 9,
+      "range": [
+        385,
+        502
+      ],
+      "replacement": "我把剩下那箱扛进仓库，关上门。出来一看，他已经把车掉了个头，打算往桥底下那条路骑。\n\n“车搁我这儿。我回家过桥，捎你一段。”\n\n“我能走。”\n\n“你袋给我，别把盖儿掀了。”\n\n他这才往三轮车上一跨。一个坑颠过去，他手就托到饭盒底下。我拧了点刹车，沿桥边慢慢骑。"
+    }
+  ]
+}

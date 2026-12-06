@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "preserve": {
+      "type": "object",
+      "properties": {
+        "must_include": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "plot_facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "description"
+            ]
+          }
+        }
+      },
+      "required": [
+        "must_include",
+        "plot_facts"
+      ]
+    },
+    "patch": {
+      "type": "object",
+      "properties": {
+        "document_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "edits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "paragraph_id": {
+                "type": "string",
+                "pattern": "^p[0-9]{6,}$"
+              },
+              "original_text_hash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "replacement": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "paragraph_id",
+              "original_text_hash",
+              "replacement"
+            ]
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "document_version",
+        "edits"
+      ]
+    },
+    "editor-tasks": {
+      "type": "object",
+      "properties": {
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "paragraph_id": {
+                "type": "string",
+                "pattern": "^p[0-9]{6,}$"
+              },
+              "original_text_hash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "document_version": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "deviation_type": {
+                "pattern": "^editor_"
+              },
+              "severity": {
+                "enum": [
+                  "review",
+                  "high"
+                ]
+              },
+              "observation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision_instruction": {
+                "type": "string",
+                "minLength": 1
+              },
+              "acceptance_criteria": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "paragraph_id",
+              "original_text_hash",
+              "document_version",
+              "deviation_type",
+              "severity",
+              "observation",
+              "revision_instruction",
+              "acceptance_criteria"
+            ]
+          }
+        }
+      },
+      "required": [
+        "tasks"
+      ]
+    },
+    "editor-review": {
+      "type": "object",
+      "properties": {
+        "before_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "after_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "quality": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ]
+        },
+        "originality": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ]
+        },
+        "facts": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "pass",
+              "fail",
+              "needs_review"
+            ]
+          }
+        },
+        "semantic_improvement": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "before_version",
+        "after_version",
+        "quality",
+        "originality",
+        "facts",
+        "semantic_improvement",
+        "notes"
+      ]
+    },
+    "final-review": {
+      "type": "object",
+      "properties": {
+        "document_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "quality": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ]
+        },
+        "originality": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ]
+        },
+        "content_preservation": {
+          "enum": [
+            "pass",
+            "fail",
+            "needs_review"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "document_version",
+        "quality",
+        "originality",
+        "content_preservation",
+        "notes"
+      ]
+    }
+  }
+}

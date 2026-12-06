@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "style_fingerprint"
+    },
+    "algorithm_version": {
+      "const": "1.0.0"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "chars": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "name",
+        "sha256",
+        "chars"
+      ]
+    },
+    "features": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    "support": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "distributions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "channels": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "content_sketch": {
+      "type": "object",
+      "properties": {
+        "copy_width": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "copy_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "copy_distinct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "topic_keys": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "topic_distinct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "topic_ignore_terms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "copy_width",
+        "copy_keys",
+        "copy_distinct",
+        "topic_keys",
+        "topic_distinct",
+        "topic_ignore_terms"
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "algorithm_version",
+    "source",
+    "features",
+    "support",
+    "distributions",
+    "channels",
+    "content_sketch"
+  ]
+}

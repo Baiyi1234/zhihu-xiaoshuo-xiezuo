@@ -1,0 +1,29 @@
+{
+  "genre": "示例题材（替换）",
+  "narrative_perspective": "第一人称",
+  "contextual_exceptions": [
+    "写明一种有证据的场景例外"
+  ],
+  "semantic_features": [
+    {
+      "feature_id": "first-person-limits",
+      "dimension": "narrator",
+      "name": "第一人称知识范围",
+      "observation": "填写实际观察",
+      "evidence": [
+        {
+          "source_id": "src-请替换成指纹中的ID",
+          "line_start": 3,
+          "line_end": 7,
+          "reason": "记录具体动作及它为何支持观察"
+        }
+      ],
+      "confidence": 0.5,
+      "writing_rule": "给出场景条件和动作",
+      "revision_rule": "写出具体的替换方法",
+      "nontransferable": [
+        "概括作品专属元素"
+      ]
+    }
+  ]
+}

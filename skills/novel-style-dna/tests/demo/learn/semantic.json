@@ -1,0 +1,88 @@
+{
+  "genre": "市井现实短篇",
+  "narrative_perspective": "第一人称，限在叙述者亲历和后来获知的范围内",
+  "contextual_exceptions": [
+    "人物处理同一件事情时可以保留一段稍长的连续动作。",
+    "新进场的人物可能需要一句完整说明，尤其当省略会让说话关系难以判断。",
+    "存在事实作用的价钱、日期与交接信息照常写。"
+  ],
+  "semantic_features": [
+    {
+      "dimension": "narrator", "feature_id": "firsthand_knowledge", "name": "叙述者从眼前补齐认知",
+      "observation": "叙述者先说自己看见了什么，再用和物件相关的一点旧事说明自己为何看得懂。旧事可以让他的初步判断落空。",
+      "evidence": [
+        {"source_id": "src-7dfcdca11938d519", "line_start": 9, "line_end": 15, "reason": "摸齿口引出旧锁，空钩和后来现身的人逐步改变判断。"},
+        {"source_id": "src-5325d72e77c4b184", "line_start": 9, "line_end": 15, "reason": "发现车的位置和歪镜之后才意识到父亲来过，随后依裤脚作出可纠正的判断。"}
+      ],
+      "confidence": 0.83,
+      "writing_rule": "安排叙述者先摸到、听见或看错一个与当前差事有关的东西，再补一句他确实知道的旧事。",
+      "revision_rule": "把叙述者替旁人下的动机结论换成可见动作、他听到的话或一个明确的猜测。",
+      "nontransferable": ["参考中的旧钥匙与红绳组合", "旧镜子、偏短裤脚与鞋垫的组合"]
+    },
+    {
+      "dimension": "characters", "feature_id": "separate_interests", "name": "对白各有当下要办的事",
+      "observation": "问话者想弄清眼前的问题，回答者多顺着自己的事往下说。两个人的话接得起来，信息往往要多问一次。",
+      "evidence": [
+        {"source_id": "src-5325d72e77c4b184", "line_start": 17, "line_end": 23, "reason": "父亲接住后视镜的问题，又急着确认车次日是否有人用。"},
+        {"source_id": "src-348aa7d3438f9943", "line_start": 11, "line_end": 15, "reason": "同一件跑腿事有分钱和人情两层考虑，说话者各自只解释自己在意的部分。"},
+        {"source_id": "src-7dfcdca11938d519", "line_start": 17, "line_end": 23, "reason": "付款和菜是两个人不同的关注点，母亲最后把话题拉回开门。"}
+      ],
+      "confidence": 0.84,
+      "writing_rule": "让每个说话人拿着一个眼前的目标进场，允许他避开过分直接的问题，转而交代要对方动手的事。",
+      "revision_rule": "对白读来像双方讲同一套道理时，给每人删掉已知背景，换成符合利害关系的问法或行动。",
+      "nontransferable": ["不沿用各篇的亲属称谓、付款安排及送饼关系组合"]
+    },
+    {
+      "dimension": "narrative", "feature_id": "small_first_action", "name": "从眼前的难办事开场",
+      "observation": "开篇先交代一个可以当场处理的事，再让另一个人的阻拦、回答或规则让它卡住。",
+      "evidence": [
+        {"source_id": "src-7dfcdca11938d519", "line_start": 3, "line_end": 9, "reason": "关门动作发现纸包，马上得确认是谁送来的。"},
+        {"source_id": "src-5325d72e77c4b184", "line_start": 3, "line_end": 7, "reason": "原计划取裤子，等候原因先由一句短答引出。"},
+        {"source_id": "src-348aa7d3438f9943", "line_start": 3, "line_end": 9, "reason": "递纸袋时停手，柜台规则在问答和移动中交代。"}
+      ],
+      "confidence": 0.89,
+      "writing_rule": "第一场用一项具体差事开门，让旁人改掉它的做法，随后在他们商量怎么动手时给背景。",
+      "revision_rule": "开篇先讲多年沿革时，把发生摩擦的动作提到第一段，将剩余背景分给后面的通行、使用或交易。",
+      "nontransferable": ["参考各篇的纸包、取裤子和递餐开场"]
+    },
+    {
+      "dimension": "narrative", "feature_id": "last_action", "name": "末尾收在看得见的动作",
+      "observation": "结尾落在角色如何继续办小事，文本把对关系变化的判断留给读者。器物第二次出现承接不同用意。",
+      "evidence": [
+        {"source_id": "src-7dfcdca11938d519", "line_start": 25, "line_end": 27, "reason": "空钩在放回钥匙时被重新使用。"},
+        {"source_id": "src-348aa7d3438f9943", "line_start": 23, "line_end": 25, "reason": "对方接住食物并动手分，牙口细节重新起作用。"},
+        {"source_id": "src-5325d72e77c4b184", "line_start": 25, "line_end": 29, "reason": "收在问回程路线，保留关系中的日常语气。"}
+      ],
+      "confidence": 0.82,
+      "writing_rule": "给结尾留下一个仍须动作才能办完的小事，让角色的做法显示新决定。",
+      "revision_rule": "结尾已有动作承接变化时，收掉紧跟其后的主题总结。",
+      "nontransferable": ["钥匙归位、分饼、回程买葱这三个收束动作"]
+    },
+    {
+      "dimension": "life_details", "feature_id": "details_with_a_use", "name": "生活细节先解决手边问题",
+      "observation": "旧纸、盒子和工具进入文章时先有用途，让读者理解人物习惯以及这项差事为什么要多做一下。",
+      "evidence": [
+        {"source_id": "src-348aa7d3438f9943", "line_start": 17, "line_end": 21, "reason": "饭铲解决没有刀，垫纸解决盘沿问题，推车解决上楼通行。"},
+        {"source_id": "src-5325d72e77c4b184", "line_start": 17, "line_end": 23, "reason": "托住漏水的豆腐袋，顺带表现父子都熟悉这个麻烦。"},
+        {"source_id": "src-7dfcdca11938d519", "line_start": 19, "line_end": 21, "reason": "搬菜和拿报纸的次序来自当场漏水。"}
+      ],
+      "confidence": 0.9,
+      "writing_rule": "先问人物手上正在做什么，再选这个动作需要用或不得不留意的东西。",
+      "revision_rule": "挨个核对材质、颜色和物件，保留能决定动作、引导视线或让后文兑现的细节。",
+      "nontransferable": ["报纸垫漏水的菜袋", "缺边红盘及饭铲的组合"]
+    },
+    {
+      "dimension": "language", "feature_id": "spoken_compression", "name": "句子像办事时说的，但允许停顿",
+      "observation": "对白常是省略主语的问句和短答，叙述可在同段放几步相连动作。要解释的背景只在角色会注意时补进来。",
+      "evidence": [
+        {"source_id": "src-5325d72e77c4b184", "line_start": 11, "line_end": 17, "reason": "相连动作放同段，话题从裤脚长短接到临时别线。"},
+        {"source_id": "src-348aa7d3438f9943", "line_start": 17, "line_end": 23, "reason": "一整段操作之后接短对话，通过提问完成动作交接。"},
+        {"source_id": "src-7dfcdca11938d519", "line_start": 15, "line_end": 23, "reason": "几句短对白夹在忙活腾手的问题之间，未把两种句型排成规律。" }
+      ],
+      "confidence": 0.83,
+      "writing_rule": "让人临时问一句、答半句。连续动作放同段，接话或改变注意力再另起。",
+      "revision_rule": "发现一句堆着多个转折或议论，把它改成口头可说的话或分成各有主次的动作。",
+      "nontransferable": ["参考篇中特定人物的完整对白与句尾词组合"]
+    }
+  ]
+}

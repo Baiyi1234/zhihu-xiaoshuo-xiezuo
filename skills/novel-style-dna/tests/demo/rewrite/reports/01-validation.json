@@ -1,0 +1,250 @@
+{
+  "kind": "revision_validation",
+  "algorithm_version": "1.0.0",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "before_version": "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010",
+  "after_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+  "decision": "accept",
+  "reasons": [
+    "定点指标改善或编辑确认语义改善，且通过保留信息和质量检查"
+  ],
+  "changes": {
+    "same_text": false
+  },
+  "language": {
+    "before": {
+      "score": 43.577,
+      "distance": 2.076617,
+      "status": "provisional",
+      "eligible_features": 109,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 1.49248,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 5.810865,
+          "features": 23
+        },
+        "punctuation": {
+          "mean_squared_distance": 4.333594,
+          "features": 16
+        },
+        "paragraph": {
+          "mean_squared_distance": 9.896233,
+          "features": 3
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.028514,
+          "features": 3
+        }
+      },
+      "chars": 457
+    },
+    "after": {
+      "score": 89.008,
+      "distance": 0.291104,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.190959,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.036692,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.007592,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.175663,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.012802,
+          "features": 17
+        }
+      },
+      "chars": 271
+    },
+    "common_metrics": {
+      "before": 43.579,
+      "after": 91.79,
+      "delta": 48.211,
+      "common_measured_features": 109
+    },
+    "selected_tasks": [
+      {
+        "task_id": "rev-b6d082a01a3cb0",
+        "paragraph_id": "p000003",
+        "original_text_hash": "5939044cade8f2cd4135c6f58eee50ab647ff33588910c5067e35f5a02b50b60",
+        "feature_id": "sentence_mean",
+        "before": 45.7,
+        "after": 11.782609,
+        "interval": [
+          8.821921,
+          15.769048
+        ],
+        "distance_before": 29.930952000000005,
+        "distance_after": 0,
+        "improved": true,
+        "anchor_changed": true
+      },
+      {
+        "task_id": "rev-e6fefb2e934a20",
+        "paragraph_id": "p000001",
+        "original_text_hash": "8f1de3563842a4e0d0977f116488b6494f8d56e6c87d20cb2342e4cfb9b2ce3d",
+        "feature_id": "sentence_max",
+        "before": 113,
+        "after": 23,
+        "interval": [
+          0,
+          41
+        ],
+        "distance_before": 72,
+        "distance_after": 0,
+        "improved": true,
+        "anchor_changed": true
+      },
+      {
+        "task_id": "rev-c5a0302f44dedb",
+        "paragraph_id": "p000002",
+        "original_text_hash": "1e48586818306e85d098a062e26c48d1459315fd45fee61537e7aea7b9861eba",
+        "feature_id": "sentence_max",
+        "before": 49,
+        "after": 23,
+        "interval": [
+          0,
+          41
+        ],
+        "distance_before": 8,
+        "distance_after": 0,
+        "improved": true,
+        "anchor_changed": true
+      },
+      {
+        "task_id": "rev-0ec7aacf5463e1",
+        "paragraph_id": "p000004",
+        "original_text_hash": "1ab893cc6eccb685fb65d863075858c988528999fb5dd50e7d96d5b3baa52368",
+        "feature_id": "sentence_max",
+        "before": 48,
+        "after": 23,
+        "interval": [
+          0,
+          41
+        ],
+        "distance_before": 7,
+        "distance_after": 0,
+        "improved": true,
+        "anchor_changed": true
+      }
+    ]
+  },
+  "preservation": {
+    "required": {
+      "must_include": [
+        "四点收车",
+        "何老板",
+        "榆树",
+        "青布袋",
+        "搪瓷饭盒"
+      ],
+      "plot_facts": [
+        {
+          "id": "pickup",
+          "description": "何老板来拿落在车厢里的青布袋，他原本想搭末班货车去隔壁市场。"
+        },
+        {
+          "id": "daughter",
+          "description": "袋内是给女儿的搪瓷饭盒，结尾颠簸时他用手托着。"
+        },
+        {
+          "id": "bridge",
+          "description": "货车已经开走，我卸下最后一箱货后用三轮车顺道送他过桥。"
+        }
+      ]
+    },
+    "missing_exact_phrases": [],
+    "editor_facts": {
+      "pickup": "pass",
+      "daughter": "pass",
+      "bridge": "pass"
+    }
+  },
+  "originality": {
+    "before": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 438,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 438,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 438,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "after": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 252,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 252,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 252,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "new_evidence": []
+  },
+  "editor": {
+    "status": "pass",
+    "quality": "pass",
+    "originality": "pass",
+    "facts": {
+      "pickup": "pass",
+      "daughter": "pass",
+      "bridge": "pass"
+    },
+    "semantic_improvement": true,
+    "notes": "关车广播、何老板找袋、给闺女的饭盒以及卸货后过桥的顺序一致。把价值判断改成双方围绕车和杯盖的说话及动作。何老板自己找到袋子，结尾自己护住饭盒。核对过测试语料的具体角色、伏笔及结局。"
+  }
+}

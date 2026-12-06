@@ -1,0 +1,516 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "style_profile"
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile_version": {
+      "const": 1
+    },
+    "algorithm_version": {
+      "const": "1.0.0"
+    },
+    "profile_origin": {
+      "enum": [
+        "measured",
+        "mixed"
+      ]
+    },
+    "source_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source_manifest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "chars": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "source_id",
+          "name",
+          "sha256",
+          "chars"
+        ]
+      },
+      "minItems": 1
+    },
+    "genre": {
+      "type": "string",
+      "minLength": 1
+    },
+    "narrative_perspective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objective_features": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "feature_distributions": {
+      "type": "object",
+      "properties": {
+        "numeric": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "mean": {
+                "type": "number",
+                "minimum": 0
+              },
+              "median": {
+                "type": "number",
+                "minimum": 0
+              },
+              "std": {
+                "type": "number",
+                "minimum": 0
+              },
+              "p10": {
+                "type": "number",
+                "minimum": 0
+              },
+              "p25": {
+                "type": "number",
+                "minimum": 0
+              },
+              "p75": {
+                "type": "number",
+                "minimum": 0
+              },
+              "p90": {
+                "type": "number",
+                "minimum": 0
+              },
+              "low": {
+                "type": "number",
+                "minimum": 0
+              },
+              "high": {
+                "type": "number",
+                "minimum": 0
+              },
+              "scale": {
+                "type": "number",
+                "minimum": 0
+              },
+              "eligible_sources": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "observed_sources": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reliability": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "score_eligible": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "mean",
+              "median",
+              "std",
+              "p10",
+              "p25",
+              "p75",
+              "p90",
+              "low",
+              "high",
+              "scale",
+              "eligible_sources",
+              "observed_sources",
+              "reliability",
+              "score_eligible"
+            ]
+          }
+        },
+        "categorical": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "probabilities": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "eligible_sources": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reliability": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "allowance": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "probabilities",
+              "eligible_sources",
+              "reliability",
+              "allowance"
+            ]
+          }
+        },
+        "channels": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "mean": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "median": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "std": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "p10": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "p25": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "p75": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "p90": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "low": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "high": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "scale": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "eligible_sources": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "observed_sources": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "reliability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "score_eligible": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "mean",
+                "median",
+                "std",
+                "p10",
+                "p25",
+                "p75",
+                "p90",
+                "low",
+                "high",
+                "scale",
+                "eligible_sources",
+                "observed_sources",
+                "reliability",
+                "score_eligible"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "numeric",
+        "categorical",
+        "channels"
+      ]
+    },
+    "feature_weights": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 5
+      }
+    },
+    "semantic_features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "feature_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "enum": [
+              "narrator",
+              "characters",
+              "narrative",
+              "life_details",
+              "language"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "line_start": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "line_end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "line_start",
+                "line_end",
+                "reason"
+              ]
+            },
+            "minItems": 1
+          },
+          "writing_rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision_rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nontransferable": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "feature_id",
+          "name",
+          "observation",
+          "dimension",
+          "confidence",
+          "evidence",
+          "writing_rule",
+          "revision_rule",
+          "nontransferable"
+        ]
+      }
+    },
+    "writing_rules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "revision_rules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "contextual_exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "originality_constraints": {
+      "type": "object"
+    },
+    "confidence": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "provisional": {
+          "type": "boolean"
+        },
+        "source_characters": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "semantic_dimensions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "score",
+        "provisional",
+        "source_characters",
+        "semantic_dimensions"
+      ]
+    },
+    "content_sketches": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "copy_width": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "copy_keys": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "copy_distinct": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "topic_keys": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "topic_distinct": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "topic_ignore_terms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "copy_width",
+          "copy_keys",
+          "copy_distinct",
+          "topic_keys",
+          "topic_distinct",
+          "topic_ignore_terms"
+        ]
+      }
+    },
+    "user_preferences": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "kind",
+    "profile_id",
+    "profile_name",
+    "profile_version",
+    "algorithm_version",
+    "profile_origin",
+    "source_count",
+    "source_manifest",
+    "genre",
+    "narrative_perspective",
+    "objective_features",
+    "feature_distributions",
+    "feature_weights",
+    "semantic_features",
+    "writing_rules",
+    "revision_rules",
+    "contextual_exceptions",
+    "originality_constraints",
+    "confidence",
+    "content_sketches",
+    "user_preferences"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说文风指纹学习与实时写作控制技能"
+  short_description: "从中文小说提取真实文风指纹并在写作中逐段检测、修订、复测和归档"
+  default_prompt: "用 $novel-style-dna 学习我上传的参考小说，并按所得文风分段写作和复测。"

@@ -1,0 +1,13 @@
+{
+  "profile_name": "文风档案名",
+  "genre": "市井现实",
+  "narrative_perspective": "第一人称",
+  "feature_weights": {
+    "sentence_mean": 1.0
+  },
+  "writing_rules": [],
+  "revision_rules": [],
+  "source_notes": {
+    "文件名.md": "填写来源、授权或链接说明"
+  }
+}

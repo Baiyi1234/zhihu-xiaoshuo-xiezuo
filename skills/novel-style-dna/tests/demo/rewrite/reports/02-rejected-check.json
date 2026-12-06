@@ -1,0 +1,1090 @@
+{
+  "kind": "incremental_report",
+  "algorithm_version": "1.0.0",
+  "document_version": "10c03436b081bdc8584897b5a5b28124e946c0099a851efb78c16f053f29c502",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "layout": {
+    "chapters": {
+      "c001": {
+        "title": "收车以前",
+        "heading_line": 1
+      }
+    },
+    "scenes": {
+      "c001-s001": {
+        "chapter_id": "c001",
+        "heading_line": 1,
+        "title": "收车以前"
+      }
+    },
+    "paragraphs": [
+      {
+        "paragraph_id": "p000005",
+        "original_text_hash": "489de44d9a8a9c4f22028524b4e903fd1e3d14a4c522ef98f7d60324ce5ff4b5",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 3,
+        "range": [
+          8,
+          63
+        ]
+      },
+      {
+        "paragraph_id": "p000006",
+        "original_text_hash": "3f1ed49766bd2d5f28e5b653da9bd5915c3d273d11ab132109cbdf984671b8ae",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 5,
+        "range": [
+          65,
+          86
+        ]
+      },
+      {
+        "paragraph_id": "p000007",
+        "original_text_hash": "b990b9ffe3c7089a6bbb387dabaa3c9daab6b2b4b055e6ff64144b8dec356104",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 7,
+        "range": [
+          88,
+          114
+        ]
+      },
+      {
+        "paragraph_id": "p000008",
+        "original_text_hash": "a44138b605be648bf74d6d1b5df1a8b80d2d446f091cc4880196ad8f4ce597e7",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 9,
+        "range": [
+          116,
+          138
+        ]
+      },
+      {
+        "paragraph_id": "p000009",
+        "original_text_hash": "3d4bc2074044b4dd449e1b0d09d2fc3cad495d8ffa5bbcc47541fc0651f55a0f",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 11,
+        "range": [
+          140,
+          197
+        ]
+      },
+      {
+        "paragraph_id": "p000010",
+        "original_text_hash": "fdff2e78c6dcc29461c9ab460b74cb2b3d0adcf222cf701bd0d8bb715a219c09",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 13,
+        "range": [
+          199,
+          222
+        ]
+      },
+      {
+        "paragraph_id": "p000011",
+        "original_text_hash": "d48eb7226289663b12f9eeca3c0d7b1d894c0258c18b71e6b32285c825985291",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 15,
+        "range": [
+          224,
+          265
+        ]
+      },
+      {
+        "paragraph_id": "p000012",
+        "original_text_hash": "aa831471d7f7afe075214be89db4a94fc602ed17f0a522e9c5988227270bfa42",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 17,
+        "range": [
+          267,
+          286
+        ]
+      },
+      {
+        "paragraph_id": "p000013",
+        "original_text_hash": "a2583be9c7709e72756749ed840cba7de34d7966f35a0c0abdfb6fb0de108a3b",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 19,
+        "range": [
+          288,
+          294
+        ]
+      },
+      {
+        "paragraph_id": "p000014",
+        "original_text_hash": "2d9ff930c71b2324ff001aaeabb73377d29181ea5477a64755f24e2d6825d630",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 21,
+        "range": [
+          296,
+          310
+        ]
+      },
+      {
+        "paragraph_id": "p000015",
+        "original_text_hash": "e34a2d8720679615d5891d4b059d16721a1dcccd71b1059f8d1c21f31adb54fd",
+        "chapter_id": "c001",
+        "scene_id": "c001-s001",
+        "line": 23,
+        "range": [
+          312,
+          354
+        ]
+      }
+    ]
+  },
+  "scopes": [
+    {
+      "scope": "scene",
+      "id": "c001-s001",
+      "paragraph_ids": [
+        "p000005",
+        "p000006",
+        "p000007",
+        "p000008",
+        "p000009",
+        "p000010",
+        "p000011",
+        "p000012",
+        "p000013",
+        "p000014",
+        "p000015"
+      ],
+      "lines": [
+        3,
+        23
+      ],
+      "support": {
+        "chars": 276,
+        "sentences": 23,
+        "paragraphs": 11,
+        "chapters": 1,
+        "scenes": 1,
+        "sentence_pairs": 12,
+        "paragraph_pairs": 10,
+        "dialogue_chars": 83,
+        "narration_chars": 193,
+        "quotes": 6,
+        "punctuation": 50,
+        "bigrams": 265
+      },
+      "index": {
+        "score": 88.327,
+        "distance": 0.310309,
+        "status": "provisional",
+        "eligible_features": 131,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 0.094478,
+            "features": 64
+          },
+          "syntax": {
+            "mean_squared_distance": 0.191343,
+            "features": 23
+          },
+          "paragraph": {
+            "mean_squared_distance": 0.007542,
+            "features": 12
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.175304,
+            "features": 15
+          },
+          "punctuation": {
+            "mean_squared_distance": 0.012793,
+            "features": 17
+          }
+        },
+        "chars": 276
+      },
+      "signals": {
+        "function.的": {
+          "feature_id": "function.的",
+          "name": "「的」频率",
+          "group": "lexicon",
+          "actual": 14.492754,
+          "unit": "次/千单位",
+          "weight": 0.22,
+          "sample": 276,
+          "minimum_sample": 180,
+          "target_interval": [
+            19.480108,
+            28.577661
+          ],
+          "target_median": 25.316456,
+          "direction": "low",
+          "deviation": 1.66245,
+          "reliability": 0.76667,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "function.把": {
+          "feature_id": "function.把",
+          "name": "「把」频率",
+          "group": "lexicon",
+          "actual": 14.492754,
+          "unit": "次/千单位",
+          "weight": 0.22,
+          "sample": 276,
+          "minimum_sample": 180,
+          "target_interval": [
+            21.88251,
+            28.577661
+          ],
+          "target_median": 25.316456,
+          "direction": "low",
+          "deviation": 2.46325,
+          "reliability": 0.76667,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "syntax_disposal": {
+          "feature_id": "syntax_disposal",
+          "name": "处置格式标记",
+          "group": "syntax",
+          "actual": 14.492754,
+          "unit": "次/千单位",
+          "weight": 0.6,
+          "sample": 276,
+          "minimum_sample": 130,
+          "target_interval": [
+            21.173134,
+            27.45797
+          ],
+          "target_median": 24.024024,
+          "direction": "low",
+          "deviation": 2.22679,
+          "reliability": 1.0,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "dialogue_punct_question": {
+          "feature_id": "dialogue_punct_question",
+          "name": "对白问号密度",
+          "group": "dialogue",
+          "actual": 24.096386,
+          "unit": "次/千单位",
+          "weight": 0.55,
+          "sample": 83,
+          "minimum_sample": 50,
+          "target_interval": [
+            43.764706,
+            74.937119
+          ],
+          "target_median": 58.823529,
+          "direction": "low",
+          "deviation": 1.96683,
+          "reliability": 0.83,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        }
+      }
+    },
+    {
+      "scope": "window",
+      "id": "c001-s001/p000005-p000009",
+      "paragraph_ids": [
+        "p000005",
+        "p000006",
+        "p000007",
+        "p000008",
+        "p000009"
+      ],
+      "lines": [
+        3,
+        11
+      ],
+      "support": {
+        "chars": 158,
+        "sentences": 12,
+        "paragraphs": 5,
+        "chapters": 1,
+        "scenes": 1,
+        "sentence_pairs": 7,
+        "paragraph_pairs": 4,
+        "dialogue_chars": 38,
+        "narration_chars": 120,
+        "quotes": 2,
+        "punctuation": 23,
+        "bigrams": 153
+      },
+      "index": {
+        "score": 74.374,
+        "distance": 0.74015,
+        "status": "provisional",
+        "eligible_features": 65,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 1.184931,
+            "features": 11
+          },
+          "syntax": {
+            "mean_squared_distance": 0.68302,
+            "features": 23
+          },
+          "paragraph": {
+            "mean_squared_distance": 0.0,
+            "features": 8
+          },
+          "punctuation": {
+            "mean_squared_distance": 0.871156,
+            "features": 17
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.0,
+            "features": 6
+          }
+        },
+        "chars": 158
+      },
+      "signals": {
+        "lex_personal": {
+          "feature_id": "lex_personal",
+          "name": "人称代词密度",
+          "group": "lexicon",
+          "actual": 44.303797,
+          "unit": "次/千单位",
+          "weight": 1.3,
+          "sample": 158,
+          "minimum_sample": 100,
+          "target_interval": [
+            71.268444,
+            95.635139
+          ],
+          "target_median": 87.087087,
+          "direction": "low",
+          "deviation": 3.44194,
+          "reliability": 0.79,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "syntax_disposal": {
+          "feature_id": "syntax_disposal",
+          "name": "处置格式标记",
+          "group": "syntax",
+          "actual": 6.329114,
+          "unit": "次/千单位",
+          "weight": 0.6,
+          "sample": 158,
+          "minimum_sample": 130,
+          "target_interval": [
+            21.173134,
+            27.45797
+          ],
+          "target_median": 24.024024,
+          "direction": "low",
+          "deviation": 4.94801,
+          "reliability": 0.60769,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "punct_quote_curly": {
+          "feature_id": "punct_quote_curly",
+          "name": "弯引号密度",
+          "group": "punctuation",
+          "actual": 25.316456,
+          "unit": "次/千单位",
+          "weight": 0.75,
+          "sample": 158,
+          "minimum_sample": 90,
+          "target_interval": [
+            36.190891,
+            44.244777
+          ],
+          "target_median": 41.055718,
+          "direction": "low",
+          "deviation": 3.62481,
+          "reliability": 0.87778,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        }
+      }
+    },
+    {
+      "scope": "window",
+      "id": "c001-s001/p000007-p000011",
+      "paragraph_ids": [
+        "p000007",
+        "p000008",
+        "p000009",
+        "p000010",
+        "p000011"
+      ],
+      "lines": [
+        7,
+        15
+      ],
+      "support": {
+        "chars": 143,
+        "sentences": 12,
+        "paragraphs": 5,
+        "chapters": 1,
+        "scenes": 1,
+        "sentence_pairs": 7,
+        "paragraph_pairs": 4,
+        "dialogue_chars": 56,
+        "narration_chars": 87,
+        "quotes": 3,
+        "punctuation": 26,
+        "bigrams": 138
+      },
+      "index": {
+        "score": 78.878,
+        "distance": 0.593169,
+        "status": "provisional",
+        "eligible_features": 73,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 1.193222,
+            "features": 11
+          },
+          "syntax": {
+            "mean_squared_distance": 0.230531,
+            "features": 23
+          },
+          "paragraph": {
+            "mean_squared_distance": 0.110109,
+            "features": 8
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.209346,
+            "features": 14
+          },
+          "punctuation": {
+            "mean_squared_distance": 0.016037,
+            "features": 17
+          }
+        },
+        "chars": 143
+      },
+      "signals": {
+        "lex_function": {
+          "feature_id": "lex_function",
+          "name": "虚词密度",
+          "group": "lexicon",
+          "actual": 111.888112,
+          "unit": "次/千单位",
+          "weight": 1.3,
+          "sample": 143,
+          "minimum_sample": 100,
+          "target_interval": [
+            139.622584,
+            181.84508
+          ],
+          "target_median": 152.492669,
+          "direction": "low",
+          "deviation": 1.59932,
+          "reliability": 0.715,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "lex_deictic": {
+          "feature_id": "lex_deictic",
+          "name": "指示代词密度",
+          "group": "lexicon",
+          "actual": 34.965035,
+          "unit": "次/千单位",
+          "weight": 1.3,
+          "sample": 143,
+          "minimum_sample": 100,
+          "target_interval": [
+            1.693884,
+            21.791675
+          ],
+          "target_median": 9.009009,
+          "direction": "high",
+          "deviation": 2.19556,
+          "reliability": 0.715,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "numeric_density": {
+          "feature_id": "numeric_density",
+          "name": "数字表达密度",
+          "group": "lexicon",
+          "actual": 0.0,
+          "unit": "次/千单位",
+          "weight": 1,
+          "sample": 143,
+          "minimum_sample": 100,
+          "target_interval": [
+            7.641126,
+            18.061231
+          ],
+          "target_median": 15.015015,
+          "direction": "low",
+          "deviation": 2.43452,
+          "reliability": 0.715,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "dialogue_mean": {
+          "feature_id": "dialogue_mean",
+          "name": "对白长均值",
+          "group": "dialogue",
+          "actual": 18.666667,
+          "unit": "字",
+          "weight": 1,
+          "sample": 3,
+          "minimum_sample": 3,
+          "target_interval": [
+            3.485714,
+            13.657143
+          ],
+          "target_median": 8.285714,
+          "direction": "high",
+          "deviation": 1.0019,
+          "reliability": 0.5,
+          "needs_revision": true,
+          "priority": "review",
+          "status": "measured"
+        },
+        "sentence_medium": {
+          "feature_id": "sentence_medium",
+          "name": "9–20字句比例",
+          "group": "syntax",
+          "actual": 0.25,
+          "unit": "比例",
+          "weight": 1,
+          "sample": 12,
+          "minimum_sample": 5,
+          "target_interval": [
+            0.352512,
+            0.669655
+          ],
+          "target_median": 0.448276,
+          "direction": "low",
+          "deviation": 1.02512,
+          "reliability": 1.0,
+          "needs_revision": true,
+          "priority": "review",
+          "status": "measured"
+        },
+        "syntax_disposal": {
+          "feature_id": "syntax_disposal",
+          "name": "处置格式标记",
+          "group": "syntax",
+          "actual": 13.986014,
+          "unit": "次/千单位",
+          "weight": 0.6,
+          "sample": 143,
+          "minimum_sample": 130,
+          "target_interval": [
+            21.173134,
+            27.45797
+          ],
+          "target_median": 24.024024,
+          "direction": "low",
+          "deviation": 2.39571,
+          "reliability": 0.55,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "single_sentence_para_share": {
+          "feature_id": "single_sentence_para_share",
+          "name": "单句成段比例",
+          "group": "paragraph",
+          "actual": 0.0,
+          "unit": "比例",
+          "weight": 1,
+          "sample": 5,
+          "minimum_sample": 4,
+          "target_interval": [
+            0.121758,
+            0.443809
+          ],
+          "target_median": 0.285714,
+          "direction": "low",
+          "deviation": 0.81172,
+          "reliability": 0.625,
+          "needs_revision": true,
+          "priority": "review",
+          "status": "measured"
+        },
+        "dialogue_punct_question": {
+          "feature_id": "dialogue_punct_question",
+          "name": "对白问号密度",
+          "group": "dialogue",
+          "actual": 35.714286,
+          "unit": "次/千单位",
+          "weight": 0.55,
+          "sample": 56,
+          "minimum_sample": 50,
+          "target_interval": [
+            43.764706,
+            74.937119
+          ],
+          "target_median": 58.823529,
+          "direction": "low",
+          "deviation": 0.80504,
+          "reliability": 0.56,
+          "needs_revision": true,
+          "priority": "review",
+          "status": "measured"
+        }
+      }
+    },
+    {
+      "scope": "window",
+      "id": "c001-s001/p000009-p000013",
+      "paragraph_ids": [
+        "p000009",
+        "p000010",
+        "p000011",
+        "p000012",
+        "p000013"
+      ],
+      "lines": [
+        11,
+        19
+      ],
+      "support": {
+        "chars": 122,
+        "sentences": 10,
+        "paragraphs": 5,
+        "chapters": 1,
+        "scenes": 1,
+        "sentence_pairs": 5,
+        "paragraph_pairs": 4,
+        "dialogue_chars": 35,
+        "narration_chars": 87,
+        "quotes": 3,
+        "punctuation": 24,
+        "bigrams": 117
+      },
+      "index": {
+        "score": 79.601,
+        "distance": 0.570348,
+        "status": "provisional",
+        "eligible_features": 59,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 0.995611,
+            "features": 11
+          },
+          "syntax": {
+            "mean_squared_distance": 0.048096,
+            "features": 13
+          },
+          "paragraph": {
+            "mean_squared_distance": 0.0,
+            "features": 8
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.085824,
+            "features": 10
+          },
+          "punctuation": {
+            "mean_squared_distance": 0.496954,
+            "features": 17
+          }
+        },
+        "chars": 122
+      },
+      "signals": {
+        "lex_function": {
+          "feature_id": "lex_function",
+          "name": "虚词密度",
+          "group": "lexicon",
+          "actual": 114.754098,
+          "unit": "次/千单位",
+          "weight": 1.3,
+          "sample": 122,
+          "minimum_sample": 100,
+          "target_interval": [
+            139.622584,
+            181.84508
+          ],
+          "target_median": 152.492669,
+          "direction": "low",
+          "deviation": 1.43405,
+          "reliability": 0.61,
+          "needs_revision": true,
+          "priority": "review",
+          "status": "measured"
+        },
+        "lex_deictic": {
+          "feature_id": "lex_deictic",
+          "name": "指示代词密度",
+          "group": "lexicon",
+          "actual": 32.786885,
+          "unit": "次/千单位",
+          "weight": 1.3,
+          "sample": 122,
+          "minimum_sample": 100,
+          "target_interval": [
+            1.693884,
+            21.791675
+          ],
+          "target_median": 9.009009,
+          "direction": "high",
+          "deviation": 1.83253,
+          "reliability": 0.61,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "numeric_density": {
+          "feature_id": "numeric_density",
+          "name": "数字表达密度",
+          "group": "lexicon",
+          "actual": 0.0,
+          "unit": "次/千单位",
+          "weight": 1,
+          "sample": 122,
+          "minimum_sample": 100,
+          "target_interval": [
+            7.641126,
+            18.061231
+          ],
+          "target_median": 15.015015,
+          "direction": "low",
+          "deviation": 2.43452,
+          "reliability": 0.61,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "punct_question": {
+          "feature_id": "punct_question",
+          "name": "问号密度",
+          "group": "punctuation",
+          "actual": 0.0,
+          "unit": "次/千单位",
+          "weight": 0.75,
+          "sample": 122,
+          "minimum_sample": 90,
+          "target_interval": [
+            6.536857,
+            13.908344
+          ],
+          "target_median": 9.493671,
+          "direction": "low",
+          "deviation": 2.17895,
+          "reliability": 0.67778,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        },
+        "punct_quote_curly": {
+          "feature_id": "punct_quote_curly",
+          "name": "弯引号密度",
+          "group": "punctuation",
+          "actual": 49.180328,
+          "unit": "次/千单位",
+          "weight": 0.75,
+          "sample": 122,
+          "minimum_sample": 90,
+          "target_interval": [
+            36.190891,
+            44.244777
+          ],
+          "target_median": 41.055718,
+          "direction": "high",
+          "deviation": 1.64518,
+          "reliability": 0.67778,
+          "needs_revision": true,
+          "priority": "high",
+          "status": "measured"
+        }
+      }
+    }
+  ],
+  "tasks": [],
+  "candidate_task_count": 0,
+  "semantic_review_dimensions": [
+    "抽象议论与情绪解释",
+    "人物声线混同",
+    "信息释放偏差",
+    "人物注意力与生活细节",
+    "修辞和留白",
+    "角色、关系及核心情节的原创性"
+  ],
+  "protected": {
+    "must_include": [
+      "四点收车",
+      "何老板",
+      "榆树",
+      "青布袋",
+      "搪瓷饭盒"
+    ],
+    "plot_facts": [
+      {
+        "id": "pickup",
+        "description": "何老板来拿落在车厢里的青布袋，他原本想搭末班货车去隔壁市场。"
+      },
+      {
+        "id": "daughter",
+        "description": "袋内是给女儿的搪瓷饭盒，结尾颠簸时他用手托着。"
+      },
+      {
+        "id": "bridge",
+        "description": "货车已经开走，我卸下最后一箱货后用三轮车顺道送他过桥。"
+      }
+    ]
+  },
+  "phase": "increment",
+  "delta": {
+    "added": [],
+    "edited": [
+      "p000009"
+    ],
+    "removed": [],
+    "recontextualized": [],
+    "active": [
+      "p000008",
+      "p000009",
+      "p000010"
+    ]
+  },
+  "profile_changed": false,
+  "checked_paragraph_ids": [
+    "p000008",
+    "p000009",
+    "p000010"
+  ],
+  "checked_fingerprint": {
+    "features": {
+      "char_count": 86,
+      "han_count": 86,
+      "sent_count": 8,
+      "paragraph_count": 3,
+      "chapter_count": 1,
+      "scene_count": 1,
+      "dialogue_turns": 2,
+      "dialogue_char_count": 35,
+      "narration_char_count": 51,
+      "short_para_runs": 0,
+      "consecutive_dialogue_runs": 0,
+      "max_dialogue_run": 1,
+      "max_short_para_run": 1,
+      "lex_function": 116.27907,
+      "function.的": 23.255814,
+      "function.地": 0.0,
+      "function.得": 0.0,
+      "function.了": 34.883721,
+      "function.着": 11.627907,
+      "function.过": 0.0,
+      "function.把": 0.0,
+      "function.被": 0.0,
+      "function.给": 0.0,
+      "function.就": 0.0,
+      "function.才": 0.0,
+      "function.也": 0.0,
+      "function.都": 11.627907,
+      "function.还": 0.0,
+      "function.又": 0.0,
+      "function.只": 0.0,
+      "function.却": 0.0,
+      "lex_personal": 69.767442,
+      "personal.我": 46.511628,
+      "personal.你": 0.0,
+      "personal.他": 11.627907,
+      "personal.她": 11.627907,
+      "personal.我们": 0.0,
+      "personal.你们": 0.0,
+      "personal.他们": 0.0,
+      "personal.自己": 0.0,
+      "lex_deictic": 23.255814,
+      "deictic.这": 0.0,
+      "deictic.那": 11.627907,
+      "deictic.这样": 0.0,
+      "deictic.那样": 0.0,
+      "deictic.这里": 0.0,
+      "deictic.那里": 0.0,
+      "lex_modal": 0.0,
+      "modal.啊": 0.0,
+      "modal.吗": 0.0,
+      "modal.呢": 0.0,
+      "modal.吧": 0.0,
+      "modal.嘛": 0.0,
+      "modal.呀": 0.0,
+      "modal.呗": 0.0,
+      "lex_conj": 0.0,
+      "conj.因为": 0.0,
+      "conj.所以": 0.0,
+      "conj.但是": 0.0,
+      "conj.不过": 0.0,
+      "conj.可是": 0.0,
+      "conj.然而": 0.0,
+      "conj.如果": 0.0,
+      "conj.于是": 0.0,
+      "conj.直到": 0.0,
+      "lex_negative": 34.883721,
+      "negative.没": 0.0,
+      "negative.不": 23.255814,
+      "negative.别": 0.0,
+      "negative.没有": 11.627907,
+      "negative.不会": 0.0,
+      "negative.不能": 0.0,
+      "lex_colloquial": 0.0,
+      "time_density": 11.627907,
+      "numeric_density": 0.0,
+      "digit_share": 0.0,
+      "han_share": 1.0,
+      "char_ttr": 0.790698,
+      "bigram_ttr": 1.0,
+      "repeated_bigram_share": 0.0,
+      "mattr_64": 0.84375,
+      "sentence_mean": 10.75,
+      "sentence_median": 7.0,
+      "sentence_std": 7.644442,
+      "sentence_p90": 23.3,
+      "paragraph_mean": 28.666667,
+      "paragraph_median": 18,
+      "paragraph_std": 15.797327,
+      "paragraph_p90": 44.4,
+      "chapter_mean": 86,
+      "chapter_median": 86,
+      "chapter_std": 0.0,
+      "chapter_p90": 86.0,
+      "dialogue_mean": 17.5,
+      "dialogue_median": 17.5,
+      "dialogue_std": 0.5,
+      "dialogue_p90": 17.9,
+      "sentence_short": 0.625,
+      "sentence_medium": 0.125,
+      "sentence_long": 0.25,
+      "sentence_very_long": 0.0,
+      "sentence_question": 0.125,
+      "sentence_exclaim": 0.0,
+      "sentence_similar_run": 0.0,
+      "sentence_abs_delta": 6,
+      "syntax_turn": 0.0,
+      "syntax_passive": 0.0,
+      "syntax_disposal": 0.0,
+      "syntax_cause": 0.0,
+      "syntax_condition": 0.0,
+      "syntax_negation_contrast": 0.0,
+      "syntax_parallel": 0.0,
+      "syntax_existence": 0.0,
+      "punct_comma": 46.511628,
+      "punct_period": 81.395349,
+      "punct_question": 11.627907,
+      "punct_exclamation": 0.0,
+      "punct_semicolon": 0.0,
+      "punct_colon": 0.0,
+      "punct_list_comma": 0.0,
+      "punct_ellipsis": 0.0,
+      "punct_dash": 0.0,
+      "punct_quote_curly": 46.511628,
+      "punct_quote_cjk": 0.0,
+      "punct_quote_ascii": 0.0,
+      "punct_parentheses": 0.0,
+      "punct_book_title": 0.0,
+      "punct_combinations": 23.255814,
+      "single_sentence_para_share": 0.0,
+      "short_para_share": 0.666667,
+      "long_para_share": 0.0,
+      "paragraph_length_switch": 1.0,
+      "paragraph_repeated_start": 0.0,
+      "paragraph_abs_delta": 33.5,
+      "dialogue_share": 0.406977,
+      "dialogue_narration_ratio": 0.686275,
+      "dialogue_standalone_share": 0.666667,
+      "dialogue_consecutive_share": 0.0,
+      "dialogue_tag_density": 0.0,
+      "dialogue_modal_density": 0.0,
+      "dialogue_punct_question": 28.571429,
+      "dialogue_punct_exclamation": 0.0,
+      "dialogue_punct_ellipsis": 0.0,
+      "dialogue_punct_comma": 28.571429
+    },
+    "support": {
+      "chars": 86,
+      "sentences": 8,
+      "paragraphs": 3,
+      "chapters": 1,
+      "scenes": 1,
+      "sentence_pairs": 5,
+      "paragraph_pairs": 2,
+      "dialogue_chars": 35,
+      "narration_chars": 51,
+      "quotes": 2,
+      "punctuation": 16,
+      "bigrams": 83
+    },
+    "distributions": {
+      "function_words": {
+        "都": 1,
+        "着": 1,
+        "从": 1,
+        "往": 1,
+        "的": 2,
+        "跟": 1,
+        "了": 3
+      },
+      "sentence_length": {
+        "short": 5,
+        "long": 2,
+        "medium": 1
+      },
+      "sentence_length_change": {
+        "−11至−1": 2,
+        "1至11": 2,
+        "≥12": 1
+      },
+      "sentence_opening": {
+        "对白标记": 2,
+        "其他": 2,
+        "人称": 4
+      },
+      "sentence_ending": {
+        "疑问": 1,
+        "陈述": 7
+      },
+      "punctuation_classes": {
+        "comma": 4,
+        "period": 7,
+        "question": 1,
+        "quote_curly": 4
+      },
+      "punctuation_combinations": {
+        "。”": 2
+      },
+      "paragraph_length": {
+        "1–20": 2,
+        "21–55": 1
+      },
+      "paragraph_opening": {
+        "对白标记": 2,
+        "人称": 1
+      },
+      "paragraph_ending": {
+        "陈述": 3
+      },
+      "chapter_length": {
+        "1–500": 1
+      },
+      "dialogue_punctuation": {
+        "comma": 1,
+        "period": 4,
+        "question": 1
+      },
+      "dialogue_modal": {},
+      "quote_styles": {
+        "“": 2
+      }
+    },
+    "channels": {}
+  }
+}

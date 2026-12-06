@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "paragraph_id": "p000001",
+      "original_text_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "document_version": "0000000000000000000000000000000000000000000000000000000000000000",
+      "deviation_type": "editor_voice",
+      "severity": "review",
+      "observation": "填写实际段落的观察",
+      "revision_instruction": "填写具体改法",
+      "acceptance_criteria": "填写可逐句核对的验收条件"
+    }
+  ]
+}

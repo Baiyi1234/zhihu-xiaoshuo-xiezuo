@@ -1,0 +1,125 @@
+{
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "cases": [
+    {
+      "style": "市井对白与行动",
+      "candidate": "final.md",
+      "chars": 1011,
+      "language_index": {
+        "score": 86.17,
+        "distance": 0.372116,
+        "status": "provisional",
+        "eligible_features": 131,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 0.215229,
+            "features": 64
+          },
+          "syntax": {
+            "mean_squared_distance": 0.032316,
+            "features": 23
+          },
+          "paragraph": {
+            "mean_squared_distance": 0.00253,
+            "features": 12
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.32433,
+            "features": 15
+          },
+          "punctuation": {
+            "mean_squared_distance": 0.117946,
+            "features": 17
+          }
+        },
+        "chars": 1011
+      },
+      "selected_actuals": {
+        "sentence_mean": 16.047619,
+        "dialogue_share": 0.132542,
+        "time_density": 1.978239,
+        "numeric_density": 12.858556
+      }
+    },
+    {
+      "style": "抒情描写",
+      "candidate": "抒情.md",
+      "chars": 367,
+      "language_index": {
+        "score": 42.221,
+        "distance": 2.155628,
+        "status": "provisional",
+        "eligible_features": 106,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 2.227765,
+            "features": 64
+          },
+          "syntax": {
+            "mean_squared_distance": 6.549809,
+            "features": 20
+          },
+          "punctuation": {
+            "mean_squared_distance": 4.341764,
+            "features": 16
+          },
+          "paragraph": {
+            "mean_squared_distance": 10.069085,
+            "features": 3
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.045233,
+            "features": 3
+          }
+        },
+        "chars": 367
+      },
+      "selected_actuals": {
+        "sentence_mean": 45.875,
+        "dialogue_share": 0.0,
+        "time_density": 2.724796,
+        "numeric_density": 2.724796
+      }
+    },
+    {
+      "style": "纪实记录",
+      "candidate": "纪实.md",
+      "chars": 333,
+      "language_index": {
+        "score": 47.771,
+        "distance": 1.846894,
+        "status": "provisional",
+        "eligible_features": 115,
+        "groups": {
+          "lexicon": {
+            "mean_squared_distance": 4.699151,
+            "features": 64
+          },
+          "syntax": {
+            "mean_squared_distance": 0.219765,
+            "features": 23
+          },
+          "paragraph": {
+            "mean_squared_distance": 9.053464,
+            "features": 8
+          },
+          "punctuation": {
+            "mean_squared_distance": 2.746469,
+            "features": 16
+          },
+          "dialogue": {
+            "mean_squared_distance": 0.336245,
+            "features": 4
+          }
+        },
+        "chars": 333
+      },
+      "selected_actuals": {
+        "sentence_mean": 16.65,
+        "dialogue_share": 0.0,
+        "time_density": 33.033033,
+        "numeric_density": 45.045045
+      }
+    }
+  ]
+}

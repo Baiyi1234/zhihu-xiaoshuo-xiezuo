@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "state_version": {
+      "const": 1
+    },
+    "algorithm_version": {
+      "const": "1.0.0"
+    },
+    "mode": {
+      "enum": [
+        "LEARN",
+        "WRITE",
+        "REWRITE",
+        "CHECK",
+        "MIX",
+        "COMPARE",
+        "AUTO"
+      ]
+    },
+    "profile_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "checked_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "active_paragraph": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "completed_chapters": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "completed_revision_tasks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "pending_revision_tasks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "next_paragraph_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "paragraphs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "paragraph_id": {
+            "type": "string",
+            "pattern": "^p[0-9]{6,}$"
+          },
+          "original_text_hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "range": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "chapter_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scene_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "paragraph_id",
+          "original_text_hash",
+          "line",
+          "range",
+          "chapter_id",
+          "scene_id"
+        ]
+      }
+    },
+    "revision_rounds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "last_report": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "revision_history": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "versions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    }
+  },
+  "required": [
+    "state_version",
+    "algorithm_version",
+    "mode",
+    "profile_id",
+    "current_version",
+    "checked_version",
+    "active_paragraph",
+    "completed_chapters",
+    "completed_revision_tasks",
+    "pending_revision_tasks",
+    "next_paragraph_id",
+    "paragraphs",
+    "revision_rounds",
+    "last_report",
+    "revision_history",
+    "versions"
+  ]
+}

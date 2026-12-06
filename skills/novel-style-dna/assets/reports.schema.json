@@ -1,0 +1,525 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "revision_tasks"
+        },
+        "algorithm_version": {
+          "const": "1.0.0"
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "paragraph_id": {
+                "type": "string",
+                "pattern": "^p[0-9]{6,}$"
+              },
+              "original_text_hash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "line": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "range": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "chapter_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scene_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "task_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "document_version": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "original_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "surrounding_context": {
+                "type": "object"
+              },
+              "deviation_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "severity": {
+                "enum": [
+                  "review",
+                  "high"
+                ]
+              },
+              "observed_feature": {
+                "type": "object"
+              },
+              "target_feature": {
+                "type": "object"
+              },
+              "revision_instruction": {
+                "type": "string",
+                "minLength": 1
+              },
+              "preserved_information": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "acceptance_criteria": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_scope": {
+                "type": "object"
+              },
+              "sentences": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            },
+            "required": [
+              "paragraph_id",
+              "original_text_hash",
+              "line",
+              "range",
+              "chapter_id",
+              "scene_id",
+              "task_id",
+              "document_version",
+              "original_text",
+              "surrounding_context",
+              "deviation_type",
+              "severity",
+              "observed_feature",
+              "target_feature",
+              "revision_instruction",
+              "preserved_information",
+              "acceptance_criteria",
+              "evidence_scope",
+              "sentences"
+            ]
+          }
+        },
+        "scopes": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "layout": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "kind",
+        "algorithm_version",
+        "profile_id",
+        "document_version",
+        "tasks",
+        "scopes",
+        "layout"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "incremental_report"
+        },
+        "algorithm_version": {
+          "const": "1.0.0"
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "paragraph_id": {
+                "type": "string",
+                "pattern": "^p[0-9]{6,}$"
+              },
+              "original_text_hash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "line": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "range": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "chapter_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scene_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "task_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "document_version": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "original_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "surrounding_context": {
+                "type": "object"
+              },
+              "deviation_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "severity": {
+                "enum": [
+                  "review",
+                  "high"
+                ]
+              },
+              "observed_feature": {
+                "type": "object"
+              },
+              "target_feature": {
+                "type": "object"
+              },
+              "revision_instruction": {
+                "type": "string",
+                "minLength": 1
+              },
+              "preserved_information": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "acceptance_criteria": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_scope": {
+                "type": "object"
+              },
+              "sentences": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            },
+            "required": [
+              "paragraph_id",
+              "original_text_hash",
+              "line",
+              "range",
+              "chapter_id",
+              "scene_id",
+              "task_id",
+              "document_version",
+              "original_text",
+              "surrounding_context",
+              "deviation_type",
+              "severity",
+              "observed_feature",
+              "target_feature",
+              "revision_instruction",
+              "preserved_information",
+              "acceptance_criteria",
+              "evidence_scope",
+              "sentences"
+            ]
+          }
+        },
+        "scopes": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "layout": {
+          "type": "object"
+        },
+        "delta": {
+          "type": "object"
+        },
+        "checked_fingerprint": {
+          "type": "object"
+        },
+        "phase": {
+          "enum": [
+            "increment",
+            "chapter",
+            "final"
+          ]
+        },
+        "checked_paragraph_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^p[0-9]{6,}$"
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "algorithm_version",
+        "profile_id",
+        "document_version",
+        "tasks",
+        "scopes",
+        "layout",
+        "delta",
+        "checked_fingerprint",
+        "phase",
+        "checked_paragraph_ids"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "comparison_report"
+        },
+        "algorithm_version": {
+          "const": "1.0.0"
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "language": {
+          "type": "object"
+        },
+        "narrative": {
+          "type": "object"
+        },
+        "content_similarity": {
+          "type": "object"
+        },
+        "literal_overlap": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "kind",
+        "algorithm_version",
+        "profile_id",
+        "document_version",
+        "language",
+        "narrative",
+        "content_similarity",
+        "literal_overlap"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "revision_validation"
+        },
+        "algorithm_version": {
+          "const": "1.0.0"
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "before_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "after_version": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "decision": {
+          "enum": [
+            "accept",
+            "reject",
+            "needs_editor"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "preservation": {
+          "type": "object"
+        },
+        "language": {
+          "type": "object"
+        },
+        "originality": {
+          "type": "object"
+        },
+        "editor": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "kind",
+        "algorithm_version",
+        "profile_id",
+        "before_version",
+        "after_version",
+        "decision",
+        "reasons",
+        "preservation",
+        "language",
+        "originality",
+        "editor"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "manuscript_comparison"
+        },
+        "pairs": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "pairs"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "profile_comparison"
+        },
+        "pairs": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "pairs"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "batch_comparison"
+        },
+        "reports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "const": "comparison_report"
+              },
+              "algorithm_version": {
+                "const": "1.0.0"
+              },
+              "profile_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "document_version": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "language": {
+                "type": "object"
+              },
+              "narrative": {
+                "type": "object"
+              },
+              "content_similarity": {
+                "type": "object"
+              },
+              "literal_overlap": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "kind",
+              "algorithm_version",
+              "profile_id",
+              "document_version",
+              "language",
+              "narrative",
+              "content_similarity",
+              "literal_overlap"
+            ]
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "reports"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "genre": {
+      "type": "string",
+      "minLength": 1
+    },
+    "narrative_perspective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contextual_exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "semantic_features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "feature_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "enum": [
+              "narrator",
+              "characters",
+              "narrative",
+              "life_details",
+              "language"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "line_start": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "line_end": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "line_start",
+                "line_end",
+                "reason"
+              ]
+            },
+            "minItems": 1
+          },
+          "writing_rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision_rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nontransferable": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "feature_id",
+          "name",
+          "observation",
+          "dimension",
+          "confidence",
+          "evidence",
+          "writing_rule",
+          "revision_rule",
+          "nontransferable"
+        ]
+      }
+    }
+  },
+  "required": [
+    "semantic_features"
+  ]
+}

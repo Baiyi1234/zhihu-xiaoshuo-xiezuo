@@ -1,0 +1,520 @@
+{
+  "state_version": 1,
+  "algorithm_version": "1.0.0",
+  "mode": "WRITE",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "current_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd",
+  "checked_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd",
+  "completed_chapters": [
+    "c001",
+    "c002"
+  ],
+  "active_paragraph": "p000031",
+  "paragraphs": [
+    {
+      "paragraph_id": "p000001",
+      "original_text_hash": "45adbb8f29fe20c02a66f41a603fac98566afdaebff7561ed20d83c1ca7feacb",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 5,
+      "range": [
+        16,
+        40
+      ]
+    },
+    {
+      "paragraph_id": "p000002",
+      "original_text_hash": "69e6044d63e9638a4cfaee77b90c9cb1c684c261204605627ebd63224aceaaaa",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 7,
+      "range": [
+        42,
+        70
+      ]
+    },
+    {
+      "paragraph_id": "p000003",
+      "original_text_hash": "96ed2dad9095c5bf59ae823b3f33aca09151a350014560b2571e2770854750ab",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 9,
+      "range": [
+        72,
+        80
+      ]
+    },
+    {
+      "paragraph_id": "p000004",
+      "original_text_hash": "7d49ead9d53fdfbd554101d0ff3eb76ac755a5265a44bdcbc1eeac51ffb4e939",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 11,
+      "range": [
+        82,
+        104
+      ]
+    },
+    {
+      "paragraph_id": "p000005",
+      "original_text_hash": "f9f0aaa64dcbd7d29386a0188c21ea565dce0063c0614a5bfe18345b17485e50",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 13,
+      "range": [
+        106,
+        165
+      ]
+    },
+    {
+      "paragraph_id": "p000006",
+      "original_text_hash": "7b4b9ac59111e4d3cb9bc7193f30437444104bf7cd2557cb5676deff31496e74",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 15,
+      "range": [
+        167,
+        279
+      ]
+    },
+    {
+      "paragraph_id": "p000007",
+      "original_text_hash": "1a92c9d4f9a4d68bfff97241033a914b72c111ec7962a476a3356de6e53b34e4",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 17,
+      "range": [
+        281,
+        362
+      ]
+    },
+    {
+      "paragraph_id": "p000008",
+      "original_text_hash": "c3c161e029432b58b1ebcb0e486d7451b9a203d3153f821c592486f2524698db",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 19,
+      "range": [
+        364,
+        378
+      ]
+    },
+    {
+      "paragraph_id": "p000009",
+      "original_text_hash": "c0c4318f3a0658f4bb22a6f2d61949f7f57676292dc619ab6fc59bc8fac2b64a",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 21,
+      "range": [
+        380,
+        407
+      ]
+    },
+    {
+      "paragraph_id": "p000010",
+      "original_text_hash": "df3f1a696adeb83f29dcdba3e87cdcfd7ff2712d8009f7d6b8de50817bffa5e6",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 23,
+      "range": [
+        409,
+        455
+      ]
+    },
+    {
+      "paragraph_id": "p000011",
+      "original_text_hash": "a3161017704b9c39149ef5e8726d372f4ce03e59df7660aa45ee7fc073f1479d",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 25,
+      "range": [
+        457,
+        479
+      ]
+    },
+    {
+      "paragraph_id": "p000012",
+      "original_text_hash": "678f1e922eac91a4f29cfa46d863928c8ba09eee41eaa1b1b2f83aa6d7a0bbcc",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 27,
+      "range": [
+        481,
+        540
+      ]
+    },
+    {
+      "paragraph_id": "p000013",
+      "original_text_hash": "0a01827c57997d5b670b99886ec5efc65684153657b82b70229d246f4b129419",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 29,
+      "range": [
+        542,
+        556
+      ]
+    },
+    {
+      "paragraph_id": "p000014",
+      "original_text_hash": "e87d8b63357cdcf2be6a97329fbfd007f0624ede13c99b017e0a9d5ef1c93381",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 33,
+      "range": [
+        565,
+        617
+      ]
+    },
+    {
+      "paragraph_id": "p000015",
+      "original_text_hash": "4c00264f774611029ce05b4ec77350fce54579bff3b27f115337825354096ffd",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 35,
+      "range": [
+        619,
+        656
+      ]
+    },
+    {
+      "paragraph_id": "p000016",
+      "original_text_hash": "dfdd0e60b536b2246a69fb327dcc8e412cd8bfc3d8546d125ae6c065fba8e190",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 37,
+      "range": [
+        658,
+        693
+      ]
+    },
+    {
+      "paragraph_id": "p000017",
+      "original_text_hash": "80432bbf7db72c7307b2a0e4f99315f70499de692d53e069aeae0bb49d7c75b1",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 39,
+      "range": [
+        695,
+        796
+      ]
+    },
+    {
+      "paragraph_id": "p000018",
+      "original_text_hash": "aa82fd8aa4ff2f2d5bfafcb158db8dce2a6252e7147359531a6da02f7119d1d8",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 41,
+      "range": [
+        798,
+        880
+      ]
+    },
+    {
+      "paragraph_id": "p000019",
+      "original_text_hash": "a3a1a5e7c84b30eac6b78097f33f3fde0219c5946653e56d677ac3a6c4fe3070",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 43,
+      "range": [
+        882,
+        919
+      ]
+    },
+    {
+      "paragraph_id": "p000020",
+      "original_text_hash": "c16564a0e1c91ff0e964fbb2fb28e835976b92dd3ff26b9869a2396dfbedfd02",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 45,
+      "range": [
+        921,
+        928
+      ]
+    },
+    {
+      "paragraph_id": "p000021",
+      "original_text_hash": "18db7e71b640968d5621d9369cf25186190ee29bfe969b3c6579cf83b47deb53",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 47,
+      "range": [
+        930,
+        999
+      ]
+    },
+    {
+      "paragraph_id": "p000022",
+      "original_text_hash": "35545c61ea54a1a86fbdfef0ca19dd2b19b9924321e5c249e20dd6f6bb10c6be",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 49,
+      "range": [
+        1001,
+        1034
+      ]
+    },
+    {
+      "paragraph_id": "p000023",
+      "original_text_hash": "41184a2c70c8e1482a9337d87c376b98ca81ef42da1785986bebb15406a13c57",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 51,
+      "range": [
+        1036,
+        1050
+      ]
+    },
+    {
+      "paragraph_id": "p000024",
+      "original_text_hash": "b3d33b1fd58c53d74dcc3b9776f301bb5fe08b256100084541922285ac81ac8c",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 53,
+      "range": [
+        1052,
+        1060
+      ]
+    },
+    {
+      "paragraph_id": "p000025",
+      "original_text_hash": "bb2a3bb62d5ec7bb62a24f120ac36fe51a7fdc704e9dabad5868b68a8ba66ce3",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 55,
+      "range": [
+        1062,
+        1069
+      ]
+    },
+    {
+      "paragraph_id": "p000026",
+      "original_text_hash": "5f2ca8f4ecf4c6d4591ba89dab21c26a26d8792d041b8b3af467f652b426eb74",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 57,
+      "range": [
+        1071,
+        1124
+      ]
+    },
+    {
+      "paragraph_id": "p000027",
+      "original_text_hash": "21ad86a017e0dfe18354fce4e45ed490e35a6ad7f43b59bac87fc69b55738f1d",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 59,
+      "range": [
+        1126,
+        1136
+      ]
+    },
+    {
+      "paragraph_id": "p000028",
+      "original_text_hash": "8baf1426286484bf91cec99bafc9d953b88f216ea331021074290f7347d7f24f",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 61,
+      "range": [
+        1138,
+        1175
+      ]
+    },
+    {
+      "paragraph_id": "p000029",
+      "original_text_hash": "d1b8d4f4b1a6ca852de2ae5a00015b0902eed9cdb5bcd16b4fcb26ed3a02bee4",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 63,
+      "range": [
+        1177,
+        1207
+      ]
+    },
+    {
+      "paragraph_id": "p000030",
+      "original_text_hash": "8093e8f1241adb9f34b1e19ac3de4ed6d30ca9120979153d3ede101b0948c87b",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 65,
+      "range": [
+        1209,
+        1222
+      ]
+    },
+    {
+      "paragraph_id": "p000031",
+      "original_text_hash": "7ca98e38ad26abd9033fafc861d0c28a65bf0adfee7feb22817efc149adc3db9",
+      "chapter_id": "c002",
+      "scene_id": "c002-s001",
+      "line": 67,
+      "range": [
+        1224,
+        1263
+      ]
+    }
+  ],
+  "next_paragraph_id": 32,
+  "completed_revision_tasks": [
+    {
+      "task_id": "rev-9fa8c7a5332aa8",
+      "decision": "accept",
+      "original_text_hash": "549fe315d3e51e95251c038202c116d4c0b0efd2a8056a0e2907c79e40b6447d",
+      "version": "07e55979f78d67cf66ff52a85839224f9faddac778b7eb9bc811b92263921a67"
+    },
+    {
+      "task_id": "rev-d0f117085aa86a",
+      "decision": "accept",
+      "original_text_hash": "c63d5b31b4a594532fe7e2a7a5916a2a1f0ac52d48515b9015853fe90fcebc80",
+      "version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-3c3a509ef5f497",
+      "decision": "accept",
+      "original_text_hash": "bc958e6ab839e4efa2d9631ec412bbc04b9854675a51f99d6f936ef95eae5dde",
+      "version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    }
+  ],
+  "pending_revision_tasks": [
+    {
+      "task_id": "rev-16aee5ed6a3335",
+      "paragraph_id": "p000026",
+      "original_text_hash": "5f2ca8f4ecf4c6d4591ba89dab21c26a26d8792d041b8b3af467f652b426eb74",
+      "deviation_type": "time_and_numbers",
+      "severity": "high",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-341c666b97b45f",
+      "paragraph_id": "p000017",
+      "original_text_hash": "80432bbf7db72c7307b2a0e4f99315f70499de692d53e069aeae0bb49d7c75b1",
+      "deviation_type": "long_sentences",
+      "severity": "high",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-71ad4b889bf694",
+      "paragraph_id": "p000028",
+      "original_text_hash": "8baf1426286484bf91cec99bafc9d953b88f216ea331021074290f7347d7f24f",
+      "deviation_type": "time_and_numbers",
+      "severity": "high",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-bd4c045e1e19da",
+      "paragraph_id": "p000023",
+      "original_text_hash": "41184a2c70c8e1482a9337d87c376b98ca81ef42da1785986bebb15406a13c57",
+      "deviation_type": "short_sentence_runs",
+      "severity": "high",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-ccc645883ae312",
+      "paragraph_id": "p000017",
+      "original_text_hash": "80432bbf7db72c7307b2a0e4f99315f70499de692d53e069aeae0bb49d7c75b1",
+      "deviation_type": "dense_paragraph",
+      "severity": "high",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-4b01162f2edcc2",
+      "paragraph_id": "p000006",
+      "original_text_hash": "7b4b9ac59111e4d3cb9bc7193f30437444104bf7cd2557cb5676deff31496e74",
+      "deviation_type": "dense_paragraph",
+      "severity": "high",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-971008c82324e1",
+      "paragraph_id": "p000006",
+      "original_text_hash": "7b4b9ac59111e4d3cb9bc7193f30437444104bf7cd2557cb5676deff31496e74",
+      "deviation_type": "long_sentences",
+      "severity": "review",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-e19f5f9aa2ccd0",
+      "paragraph_id": "p000018",
+      "original_text_hash": "aa82fd8aa4ff2f2d5bfafcb158db8dce2a6252e7147359531a6da02f7119d1d8",
+      "deviation_type": "dense_paragraph",
+      "severity": "review",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-c1171dbfb94b34",
+      "paragraph_id": "p000003",
+      "original_text_hash": "96ed2dad9095c5bf59ae823b3f33aca09151a350014560b2571e2770854750ab",
+      "deviation_type": "short_sentence_runs",
+      "severity": "review",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    },
+    {
+      "task_id": "rev-a5169b30da04ad",
+      "paragraph_id": "p000027",
+      "original_text_hash": "21ad86a017e0dfe18354fce4e45ed490e35a6ad7f43b59bac87fc69b55738f1d",
+      "deviation_type": "short_sentence_runs",
+      "severity": "review",
+      "document_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd"
+    }
+  ],
+  "revision_rounds": {
+    "rev-9fa8c7a5332aa8": 1,
+    "rev-d0f117085aa86a": 1,
+    "rev-3c3a509ef5f497": 1
+  },
+  "last_report": {
+    "path": "reports/03-full.json",
+    "phase": "final",
+    "version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd",
+    "localized_tasks": 10,
+    "checked_paragraphs": 31
+  },
+  "revision_history": [
+    {
+      "before_version": "31e61aa7ff7e96f56e7dc0e421c5a5f29e76a28936f87686d86b56e6e22909dd",
+      "after_version": "07e55979f78d67cf66ff52a85839224f9faddac778b7eb9bc811b92263921a67",
+      "decision": "accept",
+      "tasks": [
+        "rev-9fa8c7a5332aa8"
+      ],
+      "notes": "郑姨拦住卸掉木沿，母亲给她挪地方。我仍去找螺丝刀。修订保持取板顺序和人物动作，删掉了复述双方站位的因果长句。",
+      "validation": "reports/01-validation.json"
+    },
+    {
+      "before_version": "d265110d5711b1d88c7a618fc13ff3832b788bcd07c4a2f45cbafea517f37db6",
+      "after_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd",
+      "decision": "accept",
+      "tasks": [
+        "rev-d0f117085aa86a",
+        "rev-3c3a509ef5f497"
+      ],
+      "notes": "两句分别适配等清场的司机和站在新摊前的顾客。母亲关于黑板的承诺、郑姨从板背练字到自己写价以及第一次三块钱交易完整保留。",
+      "validation": "reports/02-validation.json"
+    }
+  ],
+  "versions": {
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {
+      "path": "versions/v-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.md",
+      "reason": "original"
+    },
+    "31e61aa7ff7e96f56e7dc0e421c5a5f29e76a28936f87686d86b56e6e22909dd": {
+      "path": "versions/v-31e61aa7ff7e96f56e7dc0e421c5a5f29e76a28936f87686d86b56e6e22909dd.md",
+      "reason": "first_scene_before_revision"
+    },
+    "07e55979f78d67cf66ff52a85839224f9faddac778b7eb9bc811b92263921a67": {
+      "path": "versions/v-07e55979f78d67cf66ff52a85839224f9faddac778b7eb9bc811b92263921a67.md",
+      "reason": "candidate_patch"
+    },
+    "d265110d5711b1d88c7a618fc13ff3832b788bcd07c4a2f45cbafea517f37db6": {
+      "path": "versions/v-d265110d5711b1d88c7a618fc13ff3832b788bcd07c4a2f45cbafea517f37db6.md",
+      "reason": "second_scene_checked"
+    },
+    "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd": {
+      "path": "versions/v-fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd.md",
+      "reason": "candidate_patch"
+    }
+  },
+  "original_version": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "profile_signature": "68e766001c41a47e0a6e29b70be052dacf01bfb5f4d16e9e521fff99b54cf299",
+  "final_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd",
+  "final_review": "reports/03-editor-final.json"
+}

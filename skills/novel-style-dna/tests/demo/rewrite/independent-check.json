@@ -1,0 +1,65 @@
+{
+  "changed_lines": [
+    {
+      "line": 7,
+      "before": "由于车已经排到了市场外面，我以充满确定性的语气宣告了他赶不上车这一严峻而违背期待的事实，然而何老板并未以激烈的态度反驳，他直接从车厢角落找到了袋子，并把袋口扒开，向我展示原本计划带给女儿的搪瓷饭盒，那份牵挂在空气中迅速完成了从普通器具到情感载体的意义转换。",
+      "after": "我说：“车都排到市场外面了，赶不上了。”何老板也没争辩，从车厢角落找出青布袋，扒开袋口给我看。里头是个搪瓷饭盒，他原打算带给女儿。"
+    }
+  ],
+  "before_version": "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010",
+  "after_version": "25a0222f38d83a6f728ede273803543b68c424b7b0e98d647d19b28a9e1841a8",
+  "decision": "accept",
+  "language": {
+    "before": 43.577,
+    "after": 49.687,
+    "delta": 6.11,
+    "common_measured_features": 109
+  },
+  "preservation": {
+    "required": {
+      "must_include": [
+        "下午三点五十六分",
+        "四点收车",
+        "市场外面",
+        "末班货车",
+        "青布袋",
+        "车厢角落",
+        "袋口",
+        "搪瓷饭盒",
+        "女儿",
+        "送他过桥"
+      ],
+      "plot_facts": [
+        {
+          "id": "missed_last_truck",
+          "description": "车已排到市场外面，因此叙述者告诉何老板他赶不上末班货车。"
+        },
+        {
+          "id": "no_argument_and_bag",
+          "description": "何老板没有激烈反驳，自己从叙述者的车厢角落找到青布袋。"
+        },
+        {
+          "id": "shows_lunchbox",
+          "description": "何老板扒开青布袋袋口，向叙述者展示搪瓷饭盒。"
+        },
+        {
+          "id": "gift_for_daughter",
+          "description": "何老板原本打算把搪瓷饭盒带给女儿。"
+        },
+        {
+          "id": "bridge_continuity",
+          "description": "后文叙述者送何老板过桥，车一颠，何老板托住饭盒，叙述者放慢速度。"
+        }
+      ]
+    },
+    "missing_exact_phrases": [],
+    "editor_facts": {
+      "missed_last_truck": "pass",
+      "no_argument_and_bag": "pass",
+      "shows_lunchbox": "pass",
+      "gift_for_daughter": "pass",
+      "bridge_continuity": "pass"
+    }
+  },
+  "after_copy_longest": 0
+}

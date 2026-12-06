@@ -1,0 +1,11 @@
+{
+  "must_include": [
+    "郑姨"
+  ],
+  "plot_facts": [
+    {
+      "id": "promise",
+      "description": "母亲已答应把黑板给郑姨"
+    }
+  ]
+}

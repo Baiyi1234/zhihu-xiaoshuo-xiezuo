@@ -1,0 +1,16 @@
+{
+  "objective_dimensions": {
+    "dialogue": 1,
+    "syntax": 2,
+    "sentence_mean": 2
+  },
+  "semantic_dimensions": {
+    "characters": 1,
+    "narrative": 2
+  },
+  "rule_decisions": [
+    "根据用户偏好填入处理冲突的动作"
+  ],
+  "creative_ranges": {},
+  "contextual_exceptions": []
+}

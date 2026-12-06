@@ -1,0 +1,209 @@
+{
+  "kind": "revision_validation",
+  "algorithm_version": "1.0.0",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "before_version": "d265110d5711b1d88c7a618fc13ff3832b788bcd07c4a2f45cbafea517f37db6",
+  "after_version": "fef253df11404f19d93dcf1731772b9e4606a40352d436ac4bb180e7a83384dd",
+  "decision": "accept",
+  "reasons": [
+    "定点指标改善或编辑确认语义改善，且通过保留信息和质量检查"
+  ],
+  "changes": {
+    "same_text": false
+  },
+  "language": {
+    "before": {
+      "score": 87.938,
+      "distance": 0.321348,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.208444,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.030605,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.001581,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.175042,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.100651,
+          "features": 17
+        }
+      },
+      "chars": 1019
+    },
+    "after": {
+      "score": 86.17,
+      "distance": 0.372116,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.215229,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.032316,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.00253,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.32433,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.117946,
+          "features": 17
+        }
+      },
+      "chars": 1011
+    },
+    "common_metrics": {
+      "before": 87.938,
+      "after": 86.17,
+      "delta": -1.768,
+      "common_measured_features": 131
+    },
+    "selected_tasks": [
+      {
+        "task_id": "rev-d0f117085aa86a",
+        "paragraph_id": "p000003",
+        "original_text_hash": "c63d5b31b4a594532fe7e2a7a5916a2a1f0ac52d48515b9015853fe90fcebc80",
+        "feature_id": null,
+        "before": null,
+        "after": null,
+        "interval": null,
+        "distance_before": null,
+        "distance_after": null,
+        "improved": false,
+        "anchor_changed": true
+      },
+      {
+        "task_id": "rev-3c3a509ef5f497",
+        "paragraph_id": "p000030",
+        "original_text_hash": "bc958e6ab839e4efa2d9631ec412bbc04b9854675a51f99d6f936ef95eae5dde",
+        "feature_id": null,
+        "before": null,
+        "after": null,
+        "interval": null,
+        "distance_before": null,
+        "distance_after": null,
+        "improved": false,
+        "anchor_changed": true
+      }
+    ]
+  },
+  "preservation": {
+    "required": {
+      "must_include": [
+        "郑姨",
+        "三块"
+      ],
+      "plot_facts": [
+        {
+          "id": "promise",
+          "description": "黑板已由母亲答应给郑姨"
+        },
+        {
+          "id": "practice",
+          "description": "郑姨来取板，背面露出她先前写的练习字"
+        },
+        {
+          "id": "agency",
+          "description": "郑姨自己写价，母亲买第一块"
+        }
+      ]
+    },
+    "missing_exact_phrases": [],
+    "editor_facts": {
+      "promise": "pass",
+      "practice": "pass",
+      "agency": "pass"
+    }
+  },
+  "originality": {
+    "before": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 1000,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 1000,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 1000,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "after": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 992,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 992,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 992,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "new_evidence": []
+  },
+  "editor": {
+    "status": "pass",
+    "quality": "pass",
+    "originality": "pass",
+    "facts": {
+      "promise": "pass",
+      "practice": "pass",
+      "agency": "pass"
+    },
+    "semantic_improvement": true,
+    "notes": "两句分别适配等清场的司机和站在新摊前的顾客。母亲关于黑板的承诺、郑姨从板背练字到自己写价以及第一次三块钱交易完整保留。"
+  }
+}

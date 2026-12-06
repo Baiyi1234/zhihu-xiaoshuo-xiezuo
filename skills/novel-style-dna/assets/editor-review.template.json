@@ -1,0 +1,11 @@
+{
+  "before_version": "0000000000000000000000000000000000000000000000000000000000000000",
+  "after_version": "0000000000000000000000000000000000000000000000000000000000000000",
+  "quality": "needs_review",
+  "originality": "needs_review",
+  "facts": {
+    "one-fact": "needs_review"
+  },
+  "semantic_improvement": false,
+  "notes": "填写已核对的事实、阅读效果和例外。"
+}

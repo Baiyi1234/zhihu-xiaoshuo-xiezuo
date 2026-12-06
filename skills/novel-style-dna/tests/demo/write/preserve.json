@@ -1,0 +1,8 @@
+{
+  "must_include": ["郑姨", "三块"],
+  "plot_facts": [
+    {"id":"promise", "description":"黑板已由母亲答应给郑姨"},
+    {"id":"practice", "description":"郑姨来取板，背面露出她先前写的练习字"},
+    {"id":"agency", "description":"郑姨自己写价，母亲买第一块"}
+  ]
+}

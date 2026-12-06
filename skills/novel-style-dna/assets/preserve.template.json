@@ -1,0 +1,11 @@
+{
+  "must_include": [
+    "必须字面保留的词组或关键数字"
+  ],
+  "plot_facts": [
+    {
+      "id": "one-fact",
+      "description": "替换为能从前后版本查证的情节事实"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "state_version": 1,
+  "algorithm_version": "1.0.0",
+  "mode": "REWRITE",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "current_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+  "checked_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+  "completed_chapters": [],
+  "active_paragraph": "p000015",
+  "paragraphs": [
+    {
+      "paragraph_id": "p000005",
+      "original_text_hash": "489de44d9a8a9c4f22028524b4e903fd1e3d14a4c522ef98f7d60324ce5ff4b5",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 3,
+      "range": [
+        8,
+        63
+      ]
+    },
+    {
+      "paragraph_id": "p000006",
+      "original_text_hash": "3f1ed49766bd2d5f28e5b653da9bd5915c3d273d11ab132109cbdf984671b8ae",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 5,
+      "range": [
+        65,
+        86
+      ]
+    },
+    {
+      "paragraph_id": "p000007",
+      "original_text_hash": "b990b9ffe3c7089a6bbb387dabaa3c9daab6b2b4b055e6ff64144b8dec356104",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 7,
+      "range": [
+        88,
+        114
+      ]
+    },
+    {
+      "paragraph_id": "p000008",
+      "original_text_hash": "a44138b605be648bf74d6d1b5df1a8b80d2d446f091cc4880196ad8f4ce597e7",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 9,
+      "range": [
+        116,
+        138
+      ]
+    },
+    {
+      "paragraph_id": "p000009",
+      "original_text_hash": "7c919a070e71d7685c93e5000add3d5643b1e3adeaede38371e54b8c0f58bd1d",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 11,
+      "range": [
+        140,
+        192
+      ]
+    },
+    {
+      "paragraph_id": "p000010",
+      "original_text_hash": "fdff2e78c6dcc29461c9ab460b74cb2b3d0adcf222cf701bd0d8bb715a219c09",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 13,
+      "range": [
+        194,
+        217
+      ]
+    },
+    {
+      "paragraph_id": "p000011",
+      "original_text_hash": "d48eb7226289663b12f9eeca3c0d7b1d894c0258c18b71e6b32285c825985291",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 15,
+      "range": [
+        219,
+        260
+      ]
+    },
+    {
+      "paragraph_id": "p000012",
+      "original_text_hash": "aa831471d7f7afe075214be89db4a94fc602ed17f0a522e9c5988227270bfa42",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 17,
+      "range": [
+        262,
+        281
+      ]
+    },
+    {
+      "paragraph_id": "p000013",
+      "original_text_hash": "a2583be9c7709e72756749ed840cba7de34d7966f35a0c0abdfb6fb0de108a3b",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 19,
+      "range": [
+        283,
+        289
+      ]
+    },
+    {
+      "paragraph_id": "p000014",
+      "original_text_hash": "2d9ff930c71b2324ff001aaeabb73377d29181ea5477a64755f24e2d6825d630",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 21,
+      "range": [
+        291,
+        305
+      ]
+    },
+    {
+      "paragraph_id": "p000015",
+      "original_text_hash": "e34a2d8720679615d5891d4b059d16721a1dcccd71b1059f8d1c21f31adb54fd",
+      "chapter_id": "c001",
+      "scene_id": "c001-s001",
+      "line": 23,
+      "range": [
+        307,
+        349
+      ]
+    }
+  ],
+  "next_paragraph_id": 16,
+  "completed_revision_tasks": [
+    {
+      "task_id": "rev-b6d082a01a3cb0",
+      "decision": "accept",
+      "original_text_hash": "5939044cade8f2cd4135c6f58eee50ab647ff33588910c5067e35f5a02b50b60",
+      "version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97"
+    },
+    {
+      "task_id": "rev-e6fefb2e934a20",
+      "decision": "accept",
+      "original_text_hash": "8f1de3563842a4e0d0977f116488b6494f8d56e6c87d20cb2342e4cfb9b2ce3d",
+      "version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97"
+    },
+    {
+      "task_id": "rev-c5a0302f44dedb",
+      "decision": "accept",
+      "original_text_hash": "1e48586818306e85d098a062e26c48d1459315fd45fee61537e7aea7b9861eba",
+      "version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97"
+    },
+    {
+      "task_id": "rev-0ec7aacf5463e1",
+      "decision": "accept",
+      "original_text_hash": "1ab893cc6eccb685fb65d863075858c988528999fb5dd50e7d96d5b3baa52368",
+      "version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97"
+    }
+  ],
+  "pending_revision_tasks": [],
+  "revision_rounds": {
+    "rev-b6d082a01a3cb0": 1,
+    "rev-e6fefb2e934a20": 1,
+    "rev-c5a0302f44dedb": 1,
+    "rev-0ec7aacf5463e1": 1
+  },
+  "last_report": {
+    "path": "reports/03-full.json",
+    "phase": "final",
+    "version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+    "localized_tasks": 0,
+    "checked_paragraphs": 11
+  },
+  "revision_history": [
+    {
+      "before_version": "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010",
+      "after_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+      "decision": "accept",
+      "tasks": [
+        "rev-b6d082a01a3cb0",
+        "rev-e6fefb2e934a20",
+        "rev-c5a0302f44dedb",
+        "rev-0ec7aacf5463e1"
+      ],
+      "notes": "关车广播、何老板找袋、给闺女的饭盒以及卸货后过桥的顺序一致。把价值判断改成双方围绕车和杯盖的说话及动作。何老板自己找到袋子，结尾自己护住饭盒。核对过测试语料的具体角色、伏笔及结局。",
+      "validation": "reports/01-validation.json"
+    },
+    {
+      "before_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+      "after_version": "10c03436b081bdc8584897b5a5b28124e946c0099a851efb78c16f053f29c502",
+      "decision": "reject",
+      "tasks": [],
+      "notes": "删除了受保护的饭盒，引入了测试语料的长段相同文字。",
+      "validation": "reports/02-rejected-validation.json"
+    }
+  ],
+  "versions": {
+    "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010": {
+      "path": "versions/v-881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010.md",
+      "reason": "original"
+    },
+    "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97": {
+      "path": "versions/v-86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97.md",
+      "reason": "candidate_patch"
+    },
+    "10c03436b081bdc8584897b5a5b28124e946c0099a851efb78c16f053f29c502": {
+      "path": "versions/v-10c03436b081bdc8584897b5a5b28124e946c0099a851efb78c16f053f29c502.md",
+      "reason": "candidate_patch"
+    }
+  },
+  "original_version": "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010",
+  "profile_signature": "68e766001c41a47e0a6e29b70be052dacf01bfb5f4d16e9e521fff99b54cf299",
+  "final_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+  "final_review": "reports/03-editor-final.json"
+}

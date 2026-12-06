@@ -1,0 +1,13 @@
+{
+  "before_version": "881f8a126b256197c9a746af9fe0ac9311ee843981d9a4c9497072caa2a5e010",
+  "after_version": "86846e4c1efdd029ac436f784e953e9faf6d236b28b8e57652e6d669e6aeaa97",
+  "quality": "pass",
+  "originality": "pass",
+  "semantic_improvement": true,
+  "facts": {
+    "pickup": "pass",
+    "daughter": "pass",
+    "bridge": "pass"
+  },
+  "notes": "关车广播、何老板找袋、给闺女的饭盒以及卸货后过桥的顺序一致。把价值判断改成双方围绕车和杯盖的说话及动作。何老板自己找到袋子，结尾自己护住饭盒。核对过测试语料的具体角色、伏笔及结局。"
+}

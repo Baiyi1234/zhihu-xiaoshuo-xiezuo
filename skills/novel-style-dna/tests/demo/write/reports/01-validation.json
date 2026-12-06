@@ -1,0 +1,186 @@
+{
+  "kind": "revision_validation",
+  "algorithm_version": "1.0.0",
+  "profile_id": "style-787d497b7b0d47bf20f2",
+  "before_version": "31e61aa7ff7e96f56e7dc0e421c5a5f29e76a28936f87686d86b56e6e22909dd",
+  "after_version": "07e55979f78d67cf66ff52a85839224f9faddac778b7eb9bc811b92263921a67",
+  "decision": "accept",
+  "reasons": [
+    "定点指标改善或编辑确认语义改善，且通过保留信息和质量检查"
+  ],
+  "changes": {
+    "same_text": false
+  },
+  "language": {
+    "before": {
+      "score": 80.104,
+      "distance": 0.554605,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.335692,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.422964,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.187253,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.146755,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.445268,
+          "features": 17
+        }
+      },
+      "chars": 500
+    },
+    "after": {
+      "score": 84.9,
+      "distance": 0.409234,
+      "status": "provisional",
+      "eligible_features": 131,
+      "groups": {
+        "lexicon": {
+          "mean_squared_distance": 0.386382,
+          "features": 64
+        },
+        "syntax": {
+          "mean_squared_distance": 0.167874,
+          "features": 23
+        },
+        "paragraph": {
+          "mean_squared_distance": 0.019595,
+          "features": 12
+        },
+        "dialogue": {
+          "mean_squared_distance": 0.146755,
+          "features": 15
+        },
+        "punctuation": {
+          "mean_squared_distance": 0.116756,
+          "features": 17
+        }
+      },
+      "chars": 446
+    },
+    "common_metrics": {
+      "before": 80.104,
+      "after": 84.9,
+      "delta": 4.796,
+      "common_measured_features": 131
+    },
+    "selected_tasks": [
+      {
+        "task_id": "rev-9fa8c7a5332aa8",
+        "paragraph_id": "p000010",
+        "original_text_hash": "549fe315d3e51e95251c038202c116d4c0b0efd2a8056a0e2907c79e40b6447d",
+        "feature_id": "sentence_max",
+        "before": 87,
+        "after": 18,
+        "interval": [
+          0,
+          41
+        ],
+        "distance_before": 46,
+        "distance_after": 0,
+        "improved": true,
+        "anchor_changed": true
+      }
+    ]
+  },
+  "preservation": {
+    "required": {
+      "must_include": [
+        "郑姨"
+      ],
+      "plot_facts": [
+        {
+          "id": "promise",
+          "description": "母亲已答应把黑板给郑姨"
+        }
+      ]
+    },
+    "missing_exact_phrases": [],
+    "editor_facts": {
+      "promise": "pass"
+    }
+  },
+  "originality": {
+    "before": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 481,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 481,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 481,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "after": {
+      "status": "measured",
+      "window_width": 20,
+      "matched_candidate_windows": 0,
+      "matched_window_share": 0.0,
+      "longest_run": 0,
+      "matched_spans": 0,
+      "evidence": [],
+      "sources": [
+        {
+          "source_id": "src-348aa7d3438f9943",
+          "matched_windows": 0,
+          "candidate_windows": 427,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-5325d72e77c4b184",
+          "matched_windows": 0,
+          "candidate_windows": 427,
+          "source_window_coverage": 1.0
+        },
+        {
+          "source_id": "src-7dfcdca11938d519",
+          "matched_windows": 0,
+          "candidate_windows": 427,
+          "source_window_coverage": 1.0
+        }
+      ]
+    },
+    "new_evidence": []
+  },
+  "editor": {
+    "status": "pass",
+    "quality": "pass",
+    "originality": "pass",
+    "facts": {
+      "promise": "pass"
+    },
+    "semantic_improvement": false,
+    "notes": "郑姨拦住卸掉木沿，母亲给她挪地方。我仍去找螺丝刀。修订保持取板顺序和人物动作，删掉了复述双方站位的因果长句。"
+  }
+}

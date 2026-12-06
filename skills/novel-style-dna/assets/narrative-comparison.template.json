@@ -1,0 +1,23 @@
+{
+  "annotations": [
+    {
+      "candidate": "a.md",
+      "target": "b.md",
+      "narrative_style": "填写叙事方法相同处与差别",
+      "content_notes": "填写人物、事件和题材的关系",
+      "evidence": [
+        {
+          "candidate_lines": [
+            3,
+            9
+          ],
+          "target_lines": [
+            10,
+            14
+          ],
+          "reason": "写明比较依据"
+        }
+      ]
+    }
+  ]
+}
